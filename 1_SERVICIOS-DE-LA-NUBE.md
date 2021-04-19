@@ -2,7 +2,9 @@ Los servicios en la nube son servicios que se utilizan a través de Internet. Es
 
 Las ventajas de este tipo de servicios son evidentes, ya que su uso no está restringido a un solo equipo informático y la seguridad, capacidad de almacenamiento y recursos de la nube son mayores que los de un ordenador.
 A Continuación tenemos 2 de estos servicios en la nube:
+
 -> [Amazon Web Services (AWS)](x) <-
+
 -> [Google Cloud](x) <-
 
 ![](https://blog.cobiscorp.com/hs-fs/hubfs/nube2.jpg?width=664&name=nube2.jpg)
