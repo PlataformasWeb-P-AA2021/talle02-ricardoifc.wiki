@@ -5,6 +5,6 @@ A Continuación hablaremos de 2 de estos servicios en la nube:
 
 -> [Amazon Web Services (AWS)](https://github.com/PlataformasWeb-P-AA2021/talle02-ricardoifc/wiki/2-AWS) <-
 
--> [Google Cloud](x) <-
+-> [Google Cloud](https://github.com/PlataformasWeb-P-AA2021/talle02-ricardoifc/wiki/3-GOOGLE-CLOUD) <-
 
 ![](https://blog.cobiscorp.com/hs-fs/hubfs/nube2.jpg?width=664&name=nube2.jpg)
