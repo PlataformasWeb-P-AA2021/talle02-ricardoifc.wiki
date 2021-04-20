@@ -1,6 +1,6 @@
 # GOOGLE CLOUD
 
-![GOOGLE CLOUD](https://cloud.google.com/?hl=es)
+![GOOGLE CLOUD](https://gcloud.devoteam.com/hubfs/Google%20Cloud%20Logo%20horizontal.png)
 
 Google Cloud Platform es el conjunto de infraestructuras y servicios que Google utiliza internamente y que ahora están disponibles para cada empresa, con el fin de aplicar a varios procesos de negocio.
 
