@@ -1,5 +1,7 @@
 # Amazon Web Services
 
+![AWS](https://www.masip.es/wp-content/uploads/2020/08/aws-logo.png)
+
 Amazon Web Services (AWS), la plataforma en la nube más popular y completa del mundo, ofrece más de 200 servicios integrales de centros de datos en todo el mundo. Millones de clientes, incluidas empresas emergentes que están creciendo más rápido, empresas más grandes y agencias gubernamentales líderes, utilizan AWS para reducir precios, mejorar su agilidad e innovar más rápido.
 
 ## Tipos
