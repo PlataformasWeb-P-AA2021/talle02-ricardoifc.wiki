@@ -66,6 +66,7 @@ la opción de una empresa entre una inversión en infraestructura existente y mu
 
 ## productos de servicios en la nube que ofrecen 
 
+Amazon Web Services ofrece una amplia gama de productos en la nube global, incluyendo computación, almacenamiento, bases de datos, análisis, redes, dispositivos móviles, herramientas de desarrollo, herramientas de administración, IoT, seguridad y aplicaciones empresariales. Estos servicios ayudan a las empresas a seguir adelante con la ciudad, reducir los costos de TI y escalar. AWS ha confiado en los negocios emergentes más innovadores y las empresas para admitir una amplia variedad de cargas de trabajo, como aplicaciones en línea y móviles, desarrollo de juegos, almacenamiento y procesamiento de datos y almacenamiento.
 
 Puede revisar también:
 
